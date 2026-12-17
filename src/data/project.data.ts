@@ -22,7 +22,7 @@ export const projects: Project[] = [
     tagline: "Bring your team's work into focus.",
     description:
       "A collaborative project management platform designed to help teams organize work, manage projects, and stay connected. Built with workspace-based architecture, role-based permissions, and real-time communication.",
-    image: "/images/projects/taskflow.webp",
+    image: "/images/projects/task-flow.png",
     technologies: [
       "React",
       "Node.js",
@@ -80,7 +80,7 @@ export const projects: Project[] = [
     tagline: "Conversations without boundaries.",
     description:
       "A real-time messaging application focused on seamless communication, with private conversations, group chats, and instant message delivery.",
-    image: "/images/projects/chat-me.webp",
+    image: "/images/projects/chat-me.png",
     technologies: [
       "React",
       "Node.js",
